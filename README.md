@@ -1,7 +1,6 @@
 # EXPERIMENT--01-ALP-FOR-8086
 ## Name : GURU REVANTH KUMARAVEL RADHIKA
 ## Roll no : 212223230065
-## Date of experiment : 31.07.26
 
 ## Aim: To Write and execute ALP on fundamental arithmetic and logical operations
 ## Components required: 8086  emulator 
